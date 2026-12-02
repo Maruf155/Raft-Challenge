@@ -4,8 +4,6 @@ A single-player 3D river obstacle game written in **C++ with OpenGL, GLUT and GL
 Steer a circular raft down a dangerous river using a character who fans air with **folding fans (sensu)**.
 Reach the finish line before your raft breaks!
 
-![Gameplay screenshot](screenshots/gameplay.png)
-
 ## Features
 - One raft, one cartoon character (built from OpenGL primitives)
 - Physics-based movement: river current, momentum, drag, rotation
@@ -75,4 +73,5 @@ screenshots/         # gameplay screenshots
 MIT License. See `LICENSE`.
 
 ## Author
-**Your Name** - [GitHub profile](https://github.com/your-username)
+MD.Maruful Haque
+https://github.com/Maruf155
