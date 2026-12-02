@@ -1,0 +1,11 @@
+# Code::Blocks
+*.layout
+*.depend
+*.cbTemp
+bin/
+obj/
+# Build output
+*.o
+*.exe
+*.out
+raft_challenge
